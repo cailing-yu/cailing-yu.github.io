@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on KylieYu</title>
-    <link>https://example.org/posts/</link>
+    <link>https://cailing-yu.github.io/posts/</link>
     <description>Recent content in Posts on KylieYu</description>
     <generator>Hugo -- 0.157.0</generator>
     <language>zh-cn</language>
     <lastBuildDate>Thu, 05 Mar 2026 18:39:08 -0600</lastBuildDate>
-    <atom:link href="https://example.org/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://cailing-yu.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hello_world</title>
-      <link>https://example.org/posts/hello_world/</link>
+      <link>https://cailing-yu.github.io/posts/hello_world/</link>
       <pubDate>Thu, 05 Mar 2026 18:39:08 -0600</pubDate>
-      <guid>https://example.org/posts/hello_world/</guid>
+      <guid>https://cailing-yu.github.io/posts/hello_world/</guid>
       <description>&lt;p&gt;这是我的第一篇博客文章！我将在这里记录我的技术成长和学习心得。&lt;/p&gt;
 &lt;p&gt;今天复习了一下算法题，发现 &lt;strong&gt;滑动窗口 (Sliding Window)&lt;/strong&gt; 这个技巧在处理连续子数组问题时真的非常实用。&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# 顺便测试一下代码高亮功能&lt;/span&gt;
@@ -20,6 +20,8 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    print(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Hello, LeetCode!&amp;#34;&lt;/span&gt;)
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;hello_world()
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#960050;background-color:#1e0010&#34;&gt;!&lt;/span&gt;[这是一只可爱的龙猫](&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;images&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;totoro&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;jpg)
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
     </item>
   </channel>
